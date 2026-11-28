@@ -1,0 +1,27 @@
+{
+  "_help": "target = 'repo:OWNER/NAME' for one repo, or 'org:OWNER' for every repo in an org. all_issues = true sends every new issue; false sends only issues whose labels contain one of label_keywords.",
+
+  "label_keywords": [
+    "good first issue",
+    "good-first-issue",
+    "beginner",
+    "easy",
+    "help wanted",
+    "first-timers",
+    "first timers",
+    "starter",
+    "newcomer",
+    "gsoc"
+  ],
+
+  "max_issue_age_days": 3,
+
+  "watch": [
+    { "target": "org:theochem",               "all_issues": true  },
+    { "target": "repo:RocketChat/Rocket.Chat", "all_issues": false },
+    { "target": "repo:zulip/zulip",            "all_issues": false },
+    { "target": "repo:wagtail/wagtail",        "all_issues": false },
+    { "target": "repo:kiwix/kiwix-android",    "all_issues": false },
+    { "target": "repo:jitsi/jitsi-meet",       "all_issues": false }
+  ]
+}
